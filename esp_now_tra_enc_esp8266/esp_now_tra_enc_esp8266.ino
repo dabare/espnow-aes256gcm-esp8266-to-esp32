@@ -26,7 +26,7 @@ static const uint8_t APP_KEY[32] = {
 
 // ── Receiver MAC (unicast) ───────────────────────────────────────────────────
 // Set this to your receiver's STA MAC
-uint8_t receiverMac[6] = { 0xDE, 0xAD, 0xBE, 0xEF, 0xCA, 0xFE };
+uint8_t receiverMac[6] = { 0x54, 0x32, 0x04, 0x03, 0x51, 0xFC };
 
 // ── Packet layout (same as receiver expects) ─────────────────────────────────
 #define PACKED __attribute__((packed))
@@ -146,8 +146,8 @@ void loop() {
 
   // Send packet over ESP-NOW
   uint8_t result = esp_now_send(receiverMac, (uint8_t*)&pkt, sizeof(pkt));
-  Serial.printf("Sent seq=%lu cmd=%s -> %s\n",
-                (unsigned long)pkt.seq, plain ? "OPEN" : "CLOSE",
+  Serial.printf("Sent seq=%lu cmd=%lu -> %s\n",
+                (unsigned long)pkt.seq, plain,
                 result == 0 ? "queued" : "error");
 
   delay(5000);
