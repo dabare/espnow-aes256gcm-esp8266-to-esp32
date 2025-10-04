@@ -26,7 +26,7 @@ static const uint8_t APP_KEY[32] = {
 
 // ── Receiver MAC (unicast) ───────────────────────────────────────────────────
 // Set this to your receiver's STA MAC
-uint8_t receiverMac[6] = { 0x54, 0x32, 0x04, 0x03, 0x51, 0xFC };
+uint8_t receiverMac[6] = { 0xDE, 0xAD, 0xBE, 0xEF, 0xCA, 0xFE };
 
 // ── Packet layout (same as receiver expects) ─────────────────────────────────
 #define PACKED __attribute__((packed))
