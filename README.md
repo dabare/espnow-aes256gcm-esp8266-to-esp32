@@ -4,6 +4,7 @@
 
 > This repo matches the two sketches you shared: an ESP8266 sender (`esp_now_tra_enc_esp8266.ino`) and an ESP32 receiver (`esp_now_rec_enc.ino`). The **packet layout, key, and AAD** are aligned across both sides.
 
+Demo Video: https://youtu.be/1qiYA3LmMP4
 ---
 
 ## ✨ Features
